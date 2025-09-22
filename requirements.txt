@@ -1,0 +1,7 @@
+keras==2.6.0
+tensorflow-gpu==2.0.0
+tables
+numpy
+tqdm
+scipy
+scikit-learn
