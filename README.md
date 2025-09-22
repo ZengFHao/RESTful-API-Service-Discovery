@@ -59,7 +59,7 @@
 ## Citation
 If you find it useful and would like to cite it, the following would be appropriate:
 ```
-@inproceedings{gu2018deepcs,
+@inproceedings{Xu2025ICSOC,
   title={RESTful API Service Discovery via Comprehensive Feature Mining, Deep Neural Networks,and Contrastive Learning},
   author={Yueshen xu and Gairui Bai and WeiHao Xiao and Xinkui Zhao and Yuyu Yin and Ri Li, and Fanhao Zeng},
   booktitle={Proceedings of the 2025 23rd International Conference on Service-Oriented Computing (ICSOC 2025)},
